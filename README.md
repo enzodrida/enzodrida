@@ -5,7 +5,7 @@ Desenvolvedor de software em desenvolvimento, desenvolvendo minha escrita de có
 
 ---
 ### Hard Skills:
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,git,ps,vscode,windows,php&perline=5&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,angular,php,c,git,ps,vscode,windows,ubuntu&perline=5&theme=dark)](https://skillicons.dev)
 
 ---
 
